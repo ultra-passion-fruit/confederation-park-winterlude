@@ -58,18 +58,18 @@ These tasks are only preliminary. Please add more tasks as you go.
 
 - [x] **Member A** develops the Fragment Shader for the ice (Perlin Noise bump mapping).
 - [x] **Member C** imports the rigged character model and sets up the `AnimationMixer`.
-- [ ] **Member B** integrates physics and proper movement into character motion.
+- [x] **Member B** integrates physics and proper movement into character motion.
 - [x] **Member D** creates the Particle System for falling snow and "ice spray" physics.
 
 ### Phase 3: Advanced Features (Days 11–15)
 
-- [ ] Implement **Cube Mapping** on the ice sculptures for dynamic reflections.
-- [ ] Procedurally generate "broken ice" chunks using **Mesh Manipulation** techniques.
-- [ ] Set up **LOD (Level of Detail)** for the forest/background objects and **Frustum Culling** for performance.
+- [x] Implement **Cube Mapping** on the ice sculptures for dynamic reflections.
+- [x] Procedurally generate "broken ice" chunks using **Mesh Manipulation** techniques.
+- [x] Set up **LOD (Level of Detail)** for the forest/background objects and **Frustum Culling** for performance.
 
 ### Phase 4: Polish & Optimization (Days 16–20)
 
-- [ ] Refine player controls (smooth skating physics) and camera transitions.
-- [ ] Finalize textures (noise-based snow textures) and post-processing (Bloom for the sculptures).
-- [ ] Bug fixing, cross-browser testing, and performance profiling.
-- [ ] Final build and documentation.
+- [x] Refine player controls (smooth skating physics) and camera transitions.
+- [x] Finalize textures (noise-based snow textures) and post-processing (Bloom for the sculptures).
+- [x] Bug fixing, cross-browser testing, and performance profiling.
+- [x] Final build and documentation.
